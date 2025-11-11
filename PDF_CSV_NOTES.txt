@@ -1,0 +1,2 @@
+PDF: use barryvdh/laravel-dompdf (composer require barryvdh/laravel-dompdf)
+CSV: use maatwebsite/excel (composer require maatwebsite/excel)
